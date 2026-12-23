@@ -1,0 +1,6 @@
+@AIReactCandidateTracker.Web_HostAddress = http://localhost:5139
+
+GET {{AIReactCandidateTracker.Web_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
